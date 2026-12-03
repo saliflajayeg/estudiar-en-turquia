@@ -63,8 +63,8 @@
     <div class="hs__top">
       <div class="hs__copy">
         <p class="hs__kicker"><span class="hs__merhaba">Merhaba</span> Estudia en el extranjero desde Guinea Ecuatorial</p>
-        <h1>¿Qué quieres <em>estudiar</em> en Turquía?</h1>
-        <p class="hs__lead">Busca tu carrera y compara al momento universidades, precios e idiomas. Después te guiamos en cada paso, y la inscripción es gratuita.</p>
+        <h1>Elige tu <em>carrera</em> en Turquía.</h1>
+        <p class="hs__lead">Elige el nivel, escribe la carrera en el buscador y compara al momento universidades, precios e idiomas. Después te guiamos en cada paso.</p>
       </div>
       <aside class="live" aria-label="Ahora mismo en Estambul">
         <p class="live__k"><span class="dot"></span> Ahora mismo en Estambul</p>
@@ -74,13 +74,24 @@
       </aside>
     </div>
 
+    <div class="lvl" role="radiogroup" aria-label="Nivel de estudios">
+      <p class="lvl__k"><b>1</b> Elige el nivel</p>
+      <div class="lvl__opts">
+        <button type="button" role="radio" data-d="B" aria-checked="true"><strong>Licenciatura</strong><small>Grado universitario</small></button>
+        <button type="button" role="radio" data-d="A" aria-checked="false"><strong>FP</strong><small>Formación Profesional · 2 años</small></button>
+        <button type="button" role="radio" data-d="M" aria-checked="false"><strong>Máster</strong><small>Después de la licenciatura</small></button>
+        <button type="button" role="radio" data-d="D" aria-checked="false"><strong>Doctorado</strong><small>Después del máster</small></button>
+      </div>
+    </div>
+
+    <p class="lvl__k lvl__k--q"><b>2</b> Escribe tu carrera aquí <span class="lvl__arrow" aria-hidden="true">↓</span></p>
     <form class="sbar" id="sbar" role="search" autocomplete="off">
       <div class="sbar__f sbar__f--q">
         <label for="hq">Carrera</label>
         <input id="hq" type="text" placeholder="Medicina, Derecho, Ingeniería…" aria-autocomplete="list" aria-controls="sugg" aria-expanded="false" enterkeyhint="search">
         <ul class="sugg" id="sugg" role="listbox" hidden></ul>
       </div>
-      <div class="sbar__f">
+      <div class="sbar__f sbar__f--deg">
         <label for="hdeg">Nivel</label>
         <select id="hdeg">
           <option value="">Todos</option>
@@ -90,7 +101,7 @@
           <option value="A">Formación Profesional (FP)</option>
         </select>
       </div>
-      <div class="sbar__f">
+      <div class="sbar__f sbar__f--lang">
         <label for="hlang">Idioma</label>
         <select id="hlang">
           <option value="">Inglés o turco</option>

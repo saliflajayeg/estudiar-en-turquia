@@ -125,7 +125,11 @@ $("sbar").addEventListener("submit", (e) => {
   const exact = PROGS.find((p) => norm(p.name) === norm(hq.value));
   run(exact ? { exact: exact.name } : { q: hq.value });
 });
-hdeg.onchange = () => { state.deg = hdeg.value; if (!$("resList").hidden) render(); };
+// Botones de nivel (sustituyen al desplegable, que sigue oculto para el resto del código)
+const lvlBtns = [...document.querySelectorAll(".lvl__opts button")];
+const syncLvl = () => lvlBtns.forEach((b) => b.setAttribute("aria-checked", String(b.dataset.d === hdeg.value)));
+lvlBtns.forEach((b) => b.addEventListener("click", () => { hdeg.value = b.dataset.d; hdeg.onchange(); hq.focus(); }));
+hdeg.onchange = () => { state.deg = hdeg.value; syncLvl(); if (!$("resList").hidden) render(); };
 hlang.onchange = () => { state.lang = hlang.value; if (!$("resList").hidden) render(); };
 
 // ===== Búsqueda =====
@@ -144,7 +148,7 @@ function run({ q = "", exact = null, uni = null }, scroll = true) {
   if (state.deg && all.length && !all.some((r) => r.deg === state.deg)) {
     const c = {}; all.forEach((r) => (c[r.deg] = (c[r.deg] || 0) + 1));
     state.deg = Object.entries(c).sort((a, b) => b[1] - a[1])[0][0];
-    hdeg.value = state.deg;
+    hdeg.value = state.deg; syncLvl();
   }
   const u = new URL(location); u.searchParams.set("q", state.q); history.replaceState(null, "", u.pathname + u.search + "#resultados");
   $("resHome").hidden = true; $("resList").hidden = false;
@@ -203,7 +207,7 @@ function row(r, i) {
     <button class="btn btn--navy btn--sm rrow__go" type="button" data-i="${r.i}">Elegir <span aria-hidden="true">→</span></button>
   </article>`;
 }
-$("rTabs").addEventListener("click", (e) => { const b = e.target.closest(".rtab"); if (!b) return; state.deg = b.dataset.d; hdeg.value = state.deg; state.shown = PAGE; render(); });
+$("rTabs").addEventListener("click", (e) => { const b = e.target.closest(".rtab"); if (!b) return; state.deg = b.dataset.d; hdeg.value = state.deg; syncLvl(); state.shown = PAGE; render(); });
 $("rSort").onchange = (e) => { state.sort = e.target.value; render(); };
 $("rMore").onclick = () => { state.shown += PAGE; render(); };
 $("rRows").addEventListener("click", (e) => { const b = e.target.closest(".rrow__go"); if (b) openDrawer(ROWS.find((r) => r.i === +b.dataset.i)); });
@@ -225,7 +229,7 @@ function renderPopular() {
     </button>`).join("");
   $("pop").insertAdjacentHTML("beforeend", POPULAR.slice(0, 6).map((n) => `<button type="button" data-n="${esc(n)}">${esc(n)}</button>`).join(""));
 }
-const goProg = (n) => { hq.value = n; hdeg.value = state.deg = "B"; run({ exact: n }); };
+const goProg = (n) => { hq.value = n; hdeg.value = state.deg = "B"; syncLvl(); run({ exact: n }); };
 $("popGrid").addEventListener("click", (e) => { const b = e.target.closest(".pcard"); if (b) goProg(b.dataset.n); });
 $("pop").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) goProg(b.dataset.n); });
 

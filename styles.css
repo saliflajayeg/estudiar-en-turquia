@@ -1010,3 +1010,30 @@ h3{letter-spacing:-.01em}
 .trlist p{color:var(--muted);font-size:.92rem}
 .tr-note{color:rgba(255,255,255,.65);font-size:.82rem}
 @media (max-width:1020px){.trlist{grid-template-columns:1fr}}
+
+/* ===== Portada: nivel en botones + guía hacia el buscador ===== */
+.sbar{grid-template-columns:2fr 1fr auto}
+.sbar__f--deg{display:none}
+.lvl{width:min(1000px,100%);margin-bottom:1.3rem;animation:rise .8s .2s both}
+.lvl__k{display:flex;align-items:center;justify-content:center;gap:.55rem;font-size:.8rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.85);margin-bottom:.7rem}
+.lvl__k b{width:22px;height:22px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-size:.75rem;letter-spacing:0}
+.lvl__k--q{margin-bottom:.8rem;animation:rise .8s .22s both}
+.lvl__arrow{display:inline-block;font-size:1.05rem;color:#fff;animation:nudge 1.4s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateY(5px)}}
+.lvl__opts{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem}
+.lvl__opts button{display:flex;flex-direction:column;align-items:flex-start;gap:.1rem;text-align:left;cursor:pointer;font:inherit;color:#fff;background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.28);border-radius:16px;padding:.75rem 1rem;backdrop-filter:blur(8px);transition:background .2s ease,border-color .2s ease,color .2s ease,transform .15s ease}
+.lvl__opts button strong{font-size:1rem;font-weight:800}
+.lvl__opts button small{font-size:.76rem;font-weight:600;opacity:.75}
+.lvl__opts button[aria-checked="true"]{background:#fff;color:var(--navy);border-color:#fff;box-shadow:0 14px 34px -14px rgba(0,0,0,.6)}
+.lvl__opts button[aria-checked="true"] small{color:var(--muted);opacity:1}
+.lvl__opts button[aria-checked="true"]::after{content:"";position:absolute}
+.lvl__opts button:active{transform:scale(.98)}
+.lvl__opts button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+@media (hover:hover){.lvl__opts button:hover{border-color:#fff}}
+@media (max-width:760px){
+  .lvl__opts{grid-template-columns:1fr 1fr;gap:.5rem}
+  .lvl__opts button{padding:.6rem .8rem;border-radius:14px}
+  .lvl__opts button small{font-size:.7rem}
+  .sbar__f--lang{grid-column:1/-1}
+  .sbar__f--q+.sbar__f--deg+.sbar__f::before{display:none}
+}

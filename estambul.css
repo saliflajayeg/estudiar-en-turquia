@@ -265,3 +265,10 @@ p{text-wrap:pretty}
   .dcard,.dcard--tall{width:78vw;height:440px}
   .city--big,.pgal__main{border-radius:20px!important}
 }
+
+/* Portada: pasos 1 (nivel) y 2 (carrera) alineados con el buscador */
+.lvl{width:100%;margin:2rem 0 1.1rem}
+.lvl__k{justify-content:flex-start}
+.lvl__k--q{margin-bottom:.7rem}
+.sbar{margin-top:0}
+@media (max-width:760px){.lvl{margin-top:1.5rem}}
