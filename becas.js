@@ -39,7 +39,7 @@ function pintar() {
       <p class="bcard__cubre">${b.cubre.map(esc).join(" · ")}</p>
       <p class="bcard__req">${esc(b.requisitos)}</p>
       <div class="bcard__act">
-        <a class="btn btn--red btn--sm" data-ch="Beca: ${esc(b.nombre)}" data-track="Becas: ${esc(b.nombre)}" href="https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener">Quiero ayuda</a>
+        <a class="btn btn--red btn--sm" data-ch="Beca: ${esc(b.nombre)}" data-track="Becas: ${esc(b.nombre)}" href="https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener">Solicitar ayuda</a>
         ${b.nuestra ? `<a class="btn btn--navy btn--sm" href="${b.nuestra}">Ver requisitos</a>` : ""}
       </div>
     </article>`;
@@ -50,7 +50,7 @@ function pintar() {
 
 fetch("becas.json?v=" + Date.now()).then((r) => r.json()).then((j) => {
   DATA = j.becas;
-  $("bnote").textContent = `Fechas aproximadas según las convocatorias de años anteriores: escríbenos y te confirmamos el plazo de este año. Lista revisada el ${fecha(j.actualizado)}.`;
+  $("bnote").textContent = `Fechas orientativas según las convocatorias de años anteriores; contáctanos para confirmar el plazo vigente. Lista revisada el ${fecha(j.actualizado)}.`;
   pintar();
 });
 document.querySelectorAll('input[name="nivel"]').forEach((i) => i.addEventListener("change", pintar));
