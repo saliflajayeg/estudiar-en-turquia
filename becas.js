@@ -41,7 +41,6 @@ function pintar() {
       <div class="bcard__act">
         <a class="btn btn--red btn--sm" data-ch="Beca: ${esc(b.nombre)}" data-track="Becas: ${esc(b.nombre)}" href="https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener">Quiero ayuda</a>
         ${b.nuestra ? `<a class="btn btn--navy btn--sm" href="${b.nuestra}">Ver requisitos</a>` : ""}
-        <a class="bcard__off" href="${b.oficial}" target="_blank" rel="noopener">Web oficial ↗</a>
       </div>
     </article>`;
   }).join("") : `<p class="bempty">No hay becas con estos filtros ahora mismo. Prueba con «Todos los niveles».</p>`;
@@ -51,7 +50,7 @@ function pintar() {
 
 fetch("becas.json?v=" + Date.now()).then((r) => r.json()).then((j) => {
   DATA = j.becas;
-  $("bnote").textContent = `Fechas aproximadas según las convocatorias de años anteriores: confírmalas siempre en la web oficial. Lista revisada el ${fecha(j.actualizado)}.`;
+  $("bnote").textContent = `Fechas aproximadas según las convocatorias de años anteriores: escríbenos y te confirmamos el plazo de este año. Lista revisada el ${fecha(j.actualizado)}.`;
   pintar();
 });
 document.querySelectorAll('input[name="nivel"]').forEach((i) => i.addEventListener("change", pintar));
