@@ -50,7 +50,7 @@ const PROGS = (() => {
 const UNIS = [...new Set(ROWS.map((r) => r.uni))].map((u) => { const rows = ROWS.filter((r) => r.uni === u); return { name: u, k: norm(u), rows, slug: rows[0].slug }; });
 
 // ===== Estado =====
-const state = { q: "", exact: null, uni: null, deg: "B", lang: "", sort: "asc", shown: PAGE };
+const state = { q: "", exact: null, uni: null, all: false, deg: "B", lang: "", sort: "asc", shown: PAGE };
 const hq = $("hq"), hdeg = $("hdeg"), hlang = $("hlang"), sugg = $("sugg");
 
 // ===== Sugerencias =====
@@ -122,6 +122,8 @@ window.visualViewport?.addEventListener("resize", () => { fitSugg(); setTimeout(
 window.addEventListener("scroll", fitSugg, { passive: true });
 $("sbar").addEventListener("submit", (e) => {
   e.preventDefault();
+  // Sin escribir carrera: ver todas las carreras del nivel elegido, de la más barata a la más cara
+  if (!hq.value.trim()) return run({ all: true });
   const exact = PROGS.find((p) => norm(p.name) === norm(hq.value));
   run(exact ? { exact: exact.name } : { q: hq.value });
 });
@@ -134,31 +136,34 @@ hlang.onchange = () => { state.lang = hlang.value; if (!$("resList").hidden) ren
 
 // ===== Búsqueda =====
 function matched() {
+  if (state.all) return ROWS;
   if (state.exact) return ROWS.filter((r) => r.es === state.exact);
   if (state.uni) return ROWS.filter((r) => r.uni === state.uni);
   const toks = norm(state.q).split(/\s+/).filter(Boolean);
   return ROWS.filter((r) => toks.every((t) => r.kEs.includes(t) || r.kEn.includes(t) || r.kUni.includes(t)));
 }
-function run({ q = "", exact = null, uni = null }, scroll = true) {
-  Object.assign(state, { q: exact || uni || q, exact, uni, shown: PAGE });
+function run({ q = "", exact = null, uni = null, all = false }, scroll = true) {
+  Object.assign(state, { q: exact || uni || q, exact, uni, all, shown: PAGE });
   sugg.hidden = true;
-  if (!state.q.trim()) return reset();
+  if (all) state.sort = $("rSort").value = "asc";
+  else if (!state.q.trim()) return reset();
   // si el nivel elegido no tiene resultados, saltar al nivel con más
-  const all = matched().filter((r) => !state.lang || r.lang.includes(state.lang));
-  if (state.deg && all.length && !all.some((r) => r.deg === state.deg)) {
-    const c = {}; all.forEach((r) => (c[r.deg] = (c[r.deg] || 0) + 1));
+  const found = matched().filter((r) => !state.lang || r.lang.includes(state.lang));
+  if (state.deg && found.length && !found.some((r) => r.deg === state.deg)) {
+    const c = {}; found.forEach((r) => (c[r.deg] = (c[r.deg] || 0) + 1));
     state.deg = Object.entries(c).sort((a, b) => b[1] - a[1])[0][0];
     hdeg.value = state.deg; syncLvl();
   }
-  const u = new URL(location); u.searchParams.set("q", state.q); history.replaceState(null, "", u.pathname + u.search + "#resultados");
+  const u = new URL(location); u.search = ""; if (all) u.searchParams.set("nivel", state.deg || "todos"); else u.searchParams.set("q", state.q); history.replaceState(null, "", u.pathname + u.search + "#resultados");
   $("resHome").hidden = true; $("resList").hidden = false;
   render();
-  window.visit?.search(state.q);
-  window.track?.("search", { q: state.q, x: state.exact ? "carrera" : state.uni ? "universidad" : "texto" });
+  const qTrack = all ? `(todas · ${DEG[state.deg] || "todos los niveles"})` : state.q;
+  window.visit?.search(qTrack);
+  window.track?.("search", { q: qTrack, x: all ? "nivel" : state.exact ? "carrera" : state.uni ? "universidad" : "texto" });
   if (scroll) $("resultados").scrollIntoView({ behavior: "smooth" });
 }
 function reset() {
-  Object.assign(state, { q: "", exact: null, uni: null });
+  Object.assign(state, { q: "", exact: null, uni: null, all: false });
   hq.value = "";
   history.replaceState(null, "", location.pathname);
   $("resHome").hidden = false; $("resList").hidden = true;
@@ -177,8 +182,8 @@ function render() {
   else if (state.sort === "desc") rows.sort((a, b) => b.xaf - a.xaf);
   else rows.sort((a, b) => a.uni.localeCompare(b.uni) || a.xaf - b.xaf);
 
-  const title = state.uni ? state.uni : state.exact ? state.exact : `“${state.q}”`;
-  $("rKicker").textContent = state.uni ? "Universidad" : state.exact ? "Carrera" : "Resultados para";
+  const title = state.all ? (state.deg ? `Todas las carreras de ${DEG[state.deg].replace(" (FP)", "")}` : "Todas las carreras") : state.uni ? state.uni : state.exact ? state.exact : `“${state.q}”`;
+  $("rKicker").textContent = state.all ? "De la más barata a la más cara" : state.uni ? "Universidad" : state.exact ? "Carrera" : "Resultados para";
   $("rTitle").textContent = title;
   const nUni = new Set(rows.map((r) => r.uni)).size;
   $("kUnis").textContent = state.uni ? `${rows.length} programas` : nUni;
@@ -192,7 +197,7 @@ function render() {
   const more = $("rMore");
   more.hidden = rows.length <= state.shown;
   more.textContent = `Mostrar más (${rows.length - state.shown})`;
-  $("rAll").href = `programas.html?q=${encodeURIComponent(state.q)}`;
+  $("rAll").href = state.all ? "programas.html" : `programas.html?q=${encodeURIComponent(state.q)}`;
   window.__rows = rows;
 }
 function row(r, i) {
@@ -409,7 +414,12 @@ $("year").textContent = new Date().getFullYear();
 renderPopular();
 renderMoney();
 const urlQ = new URLSearchParams(location.search).get("q");
-if (urlQ) {
+const urlNivel = new URLSearchParams(location.search).get("nivel");
+if (urlNivel) {
+  hdeg.value = state.deg = urlNivel === "todos" ? "" : urlNivel; syncLvl();
+  run({ all: true }, false);
+  setTimeout(() => $("resultados").scrollIntoView(), 300);
+} else if (urlQ) {
   hq.value = urlQ;
   const p = PROGS.find((x) => x.name === urlQ), u = UNIS.find((x) => x.name === urlQ);
   run(p ? { exact: urlQ } : u ? { uni: urlQ } : { q: urlQ }, false);

@@ -17,8 +17,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="estambul.css">
+<link rel="stylesheet" href="styles.css?v=20261204c">
+<link rel="stylesheet" href="estambul.css?v=20261204c">
 </head>
 <body class="page-search page-colab page-becas">
 
@@ -42,15 +42,23 @@
 <section class="shero">
   <div class="shero__bg"><img src="img/library.jpg" alt=""></div>
   <div class="wrap shero__in">
-    <p class="eyebrow eyebrow--light">Becas gratuitas en todo el mundo</p>
-    <h1>Becas para estudiar fuera<br><em class="red-em">desde Guinea Ecuatorial.</em></h1>
-    <p class="shero__lead">Las becas de gobiernos y fundaciones que aceptan a estudiantes guineanos, con su plazo, lo que cubren y sus requisitos. <span>Nosotros te ayudamos a solicitarla.</span></p>
+    <p class="eyebrow eyebrow--light">Becas 2027 · Guinea Ecuatorial</p>
+    <h1>Becas para estudiar fuera.<br><em class="red-em">Nosotros te ayudamos a pedirlas.</em></h1>
+    <ol class="bhow">
+      <li><b>1</b><div><strong>Elige tu beca</strong><span>Mira la lista de abajo</span></div></li>
+      <li><b>2</b><div><strong>Pulsa «Quiero ayuda»</strong><span>Nos escribes por WhatsApp</span></div></li>
+      <li><b>3</b><div><strong>Preparamos tu solicitud</strong><span>Contigo, en nuestra oficina</span></div></li>
+    </ol>
     <div class="bsum" id="bsum"></div>
   </div>
 </section>
 
 <section class="req-sec" id="lista">
   <div class="wrap">
+    <div class="req-head">
+      <p class="eyebrow">Paso 1</p>
+      <h2>Elige tu beca</h2>
+    </div>
     <div class="bfilters" role="group" aria-label="Filtrar becas">
       <div class="chips" id="fNivel">
         <label><input type="radio" name="nivel" value="" checked><span>Todos los niveles</span></label>
@@ -65,17 +73,22 @@
   </div>
 </section>
 
-<section class="req-sec req-sec--white">
+<section class="req-sec req-sec--white" id="servicio">
   <div class="wrap">
     <div class="req-head">
-      <p class="eyebrow">Cuidado con las becas falsas</p>
-      <h2>Cómo reconocer una beca de verdad</h2>
+      <p class="eyebrow">Pasos 2 y 3</p>
+      <h2>Lo que hacemos por ti</h2>
+      <p class="bsvc__lead">No hace falta que sepas usar correos ni páginas web. Ven con tus documentos y lo hacemos contigo.</p>
     </div>
-    <ul class="ticks bwarn">
-      <li>Nadie puede <b>garantizarte</b> una beca. La decide el gobierno o la fundación que la da. Desconfía de quien te la «asegure» a cambio de dinero.</li>
-      <li>Las becas son <b>gratuitas</b>: si te la conceden, no pagas la universidad. Lo que cobramos nosotros es <b>nuestro trabajo</b>.</li>
-      <li>Nosotros te ayudamos a <b>presentar la solicitud</b>: crear tus cuentas y tu correo, rellenar los formularios, preparar documentos, cartas y traducciones, y prepararte para la entrevista.</li>
-    </ul>
+    <ol class="bsvc">
+      <li><b>01</b><strong>Revisamos si cumples</strong><span>Edad, notas y nivel: te decimos qué becas encajan contigo.</span></li>
+      <li><b>02</b><strong>Creamos tus cuentas</strong><span>Tu correo y tu cuenta en la web de la beca, a tu nombre.</span></li>
+      <li><b>03</b><strong>Rellenamos el formulario</strong><span>Contigo, paso a paso, sin errores.</span></li>
+      <li><b>04</b><strong>Documentos y traducciones</strong><span>Te decimos qué hace falta y lo preparamos para subirlo.</span></li>
+      <li><b>05</b><strong>Carta de motivación</strong><span>La escribimos contigo para que cuente tu historia.</span></li>
+      <li><b>06</b><strong>Preparamos la entrevista</strong><span>Si te seleccionan, practicamos las preguntas.</span></li>
+    </ol>
+    <p class="bclar"><b>Para que quede claro:</b> la beca es gratuita (si te la conceden, no pagas la universidad); lo que pagas es nuestro trabajo. Quien decide es el gobierno o la fundación que da la beca, así que nadie puede garantizártela.</p>
   </div>
 </section>
 
@@ -84,8 +97,8 @@
     <div class="split">
       <div class="split__text">
         <p class="eyebrow eyebrow--light">Te ayudamos</p>
-        <h2>¿Has encontrado tu beca? Prepárala con nosotros.</h2>
-        <p class="lead">Revisamos si cumples los requisitos, preparamos tus documentos y tu carta de motivación, y te acompañamos hasta presentar la solicitud.</p>
+        <h2>¿Lista tu beca? Escríbenos.</h2>
+        <p class="lead">Dinos qué beca te interesa y te contamos qué documentos traer a la oficina.</p>
         <ul class="contact">
           <li><span class="contact__k">WhatsApp</span><a data-track="Becas (contacto)" href="https://wa.me/905466175501" target="_blank" rel="noopener">+90 546 617 55 01</a></li>
           <li><span class="contact__k">Oficina</span><span>Cruce de los semáforos de Banapá, junto al Ministerio de Hacienda · Malabo</span></li>
@@ -118,6 +131,6 @@
 
 <script src="visit.js"></script>
 <script src="track.js" defer></script>
-<script src="becas.js" defer></script>
+<script src="becas.js?v=20261204c" defer></script>
 </body>
 </html>
