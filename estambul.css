@@ -272,3 +272,11 @@ p{text-wrap:pretty}
 .lvl__k--q{margin-bottom:.7rem}
 .sbar{margin-top:0}
 @media (max-width:760px){.lvl{margin-top:1.5rem}}
+
+/* Portada: botón de becas */
+.hs__becas{display:inline-flex;align-self:flex-start;width:max-content;max-width:100%;align-items:center;gap:.7rem;margin-top:1.1rem;padding:.55rem .6rem .55rem .9rem;border-radius:12px;background:rgba(11,22,48,.55);border:1px solid rgba(255,255,255,.28);color:#fff;text-decoration:none;font-size:.95rem;backdrop-filter:blur(6px);-webkit-tap-highlight-color:transparent;transition:transform .12s ease-out,background-color .2s;animation:rise .8s .4s both}
+.hs__becas-ico{font-size:1.15rem;line-height:1}
+.hs__becas-go{background:var(--red);border-radius:8px;padding:.4rem .75rem;font-weight:800;font-size:.86rem;white-space:nowrap}
+.hs__becas:hover{background:rgba(11,22,48,.8)}
+.hs__becas:active{transform:scale(.97)}
+@media (max-width:560px){.hs__becas{display:flex;width:100%;align-self:stretch;font-size:.88rem}.hs__becas-go{margin-left:auto}}
