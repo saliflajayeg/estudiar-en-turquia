@@ -1,0 +1,221 @@
+{
+  "actualizado": "2026-12-04",
+  "becas": [
+    {
+      "id": "turkiye",
+      "nombre": "Türkiye Bursları",
+      "pais": "Turquía",
+      "flag": "🇹🇷",
+      "niveles": [
+        "Grado",
+        "Máster",
+        "Doctorado"
+      ],
+      "cubre": [
+        "Matrícula",
+        "Residencia",
+        "Ayuda mensual",
+        "Seguro médico",
+        "Billete de avión",
+        "Curso de turco"
+      ],
+      "requisitos": "Grado: menos de 21 años y nota mínima 70 % (90 % en Medicina). Máster: menos de 30. Doctorado: menos de 35.",
+      "abre": "2027-01-10",
+      "cierra": "2027-02-20",
+      "oficial": "https://turkiyeburslari.gov.tr/",
+      "nuestra": "beca.html",
+      "destacada": true,
+      "iso": "tr"
+    },
+    {
+      "id": "hungaricum",
+      "nombre": "Stipendium Hungaricum",
+      "pais": "Hungría",
+      "flag": "🇭🇺",
+      "niveles": [
+        "Grado",
+        "Máster",
+        "Doctorado"
+      ],
+      "cubre": [
+        "Matrícula",
+        "Ayuda mensual",
+        "Residencia o ayuda para alojamiento",
+        "Seguro médico"
+      ],
+      "requisitos": "Guinea Ecuatorial es país socio del programa. Las carreras disponibles dependen del acuerdo con cada país.",
+      "abre": "2026-11-01",
+      "cierra": "2027-01-15",
+      "oficial": "https://stipendiumhungaricum.hu/",
+      "iso": "hu"
+    },
+    {
+      "id": "rusia",
+      "nombre": "Cuota del Gobierno de Rusia",
+      "pais": "Rusia",
+      "flag": "🇷🇺",
+      "niveles": [
+        "Grado",
+        "Máster",
+        "Doctorado"
+      ],
+      "cubre": [
+        "Matrícula",
+        "Pequeña ayuda mensual",
+        "Plaza en residencia"
+      ],
+      "requisitos": "Abierta a estudiantes de todo el mundo. No cubre el billete de avión ni la comida.",
+      "abre": "2026-09-15",
+      "cierra": "2027-01-15",
+      "oficial": "https://education-in-russia.com/",
+      "iso": "ru"
+    },
+    {
+      "id": "erasmus",
+      "nombre": "Erasmus Mundus",
+      "pais": "Unión Europea",
+      "flag": "🇪🇺",
+      "niveles": [
+        "Máster"
+      ],
+      "cubre": [
+        "Matrícula",
+        "Ayuda mensual",
+        "Viaje",
+        "Seguro"
+      ],
+      "requisitos": "Máster conjunto en 2 o más países europeos. Abierto a todo el mundo. Cada máster tiene su propio plazo.",
+      "abre": "2026-10-01",
+      "cierra": "2027-01-31",
+      "oficial": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+      "iso": "eu"
+    },
+    {
+      "id": "gks-g",
+      "nombre": "Global Korea Scholarship · Máster y Doctorado",
+      "pais": "Corea del Sur",
+      "flag": "🇰🇷",
+      "niveles": [
+        "Máster",
+        "Doctorado"
+      ],
+      "cubre": [
+        "Matrícula",
+        "Ayuda mensual",
+        "Billete de avión",
+        "Seguro médico",
+        "Curso de coreano"
+      ],
+      "requisitos": "Guinea Ecuatorial suele tener 1 plaza al año. Menos de 40 años.",
+      "abre": "2027-02-01",
+      "cierra": "2027-03-15",
+      "oficial": "https://www.studyinkorea.go.kr/",
+      "iso": "kr"
+    },
+    {
+      "id": "csc",
+      "nombre": "Beca del Gobierno de China (CSC)",
+      "pais": "China",
+      "flag": "🇨🇳",
+      "niveles": [
+        "Grado",
+        "Máster",
+        "Doctorado"
+      ],
+      "cubre": [
+        "Matrícula",
+        "Residencia",
+        "Ayuda mensual",
+        "Seguro médico"
+      ],
+      "requisitos": "Se solicita a través de la embajada de China o directamente a algunas universidades. Plazos según la universidad.",
+      "abre": "2027-01-01",
+      "cierra": "2027-04-15",
+      "oficial": "https://www.campuschina.org/",
+      "iso": "cn"
+    },
+    {
+      "id": "chevening",
+      "nombre": "Chevening",
+      "pais": "Reino Unido",
+      "flag": "🇬🇧",
+      "niveles": [
+        "Máster"
+      ],
+      "cubre": [
+        "Matrícula",
+        "Ayuda mensual",
+        "Billete de avión",
+        "Visado"
+      ],
+      "requisitos": "Máster de 1 año. Hace falta licenciatura, 2 años de experiencia laboral e inglés. Guinea Ecuatorial es país elegible.",
+      "abre": "2027-08-03",
+      "cierra": "2027-10-05",
+      "oficial": "https://www.chevening.org/scholarship/equatorial-guinea/",
+      "iso": "gb"
+    },
+    {
+      "id": "daad",
+      "nombre": "DAAD · Másteres para el desarrollo (EPOS)",
+      "pais": "Alemania",
+      "flag": "🇩🇪",
+      "niveles": [
+        "Máster",
+        "Doctorado"
+      ],
+      "cubre": [
+        "Ayuda mensual",
+        "Seguro médico",
+        "Viaje",
+        "Curso de alemán"
+      ],
+      "requisitos": "Para profesionales con licenciatura y al menos 2 años de experiencia laboral. Cada programa tiene su plazo.",
+      "abre": "2027-07-01",
+      "cierra": "2027-10-31",
+      "oficial": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
+      "iso": "de"
+    },
+    {
+      "id": "gks-u",
+      "nombre": "Global Korea Scholarship · Grado",
+      "pais": "Corea del Sur",
+      "flag": "🇰🇷",
+      "niveles": [
+        "Grado"
+      ],
+      "cubre": [
+        "Matrícula",
+        "Ayuda mensual",
+        "Billete de avión",
+        "Seguro médico",
+        "Curso de coreano"
+      ],
+      "requisitos": "Menos de 25 años y bachillerato terminado. Guinea Ecuatorial suele tener 1 plaza al año.",
+      "abre": "2027-09-15",
+      "cierra": "2027-10-15",
+      "oficial": "https://www.studyinkorea.go.kr/",
+      "iso": "kr"
+    },
+    {
+      "id": "mastercard",
+      "nombre": "Mastercard Foundation Scholars",
+      "pais": "África y otros países",
+      "flag": "🌍",
+      "niveles": [
+        "Grado",
+        "Máster"
+      ],
+      "cubre": [
+        "Matrícula",
+        "Alojamiento",
+        "Ayuda para gastos",
+        "Viaje"
+      ],
+      "requisitos": "Para jóvenes africanos con buenas notas y pocos recursos. Se solicita en cada universidad socia, con sus propios plazos.",
+      "abre": null,
+      "cierra": null,
+      "oficial": "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/",
+      "iso": null
+    }
+  ]
+}
