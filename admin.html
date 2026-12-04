@@ -57,6 +57,9 @@ h2{font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercas
 .tip{position:absolute;pointer-events:none;background:var(--navy);color:#fff;font-size:.8rem;padding:.45rem .65rem;border-radius:10px;white-space:nowrap;transform:translate(-50%,-110%);opacity:0;transition:opacity .12s}
 .tip b{display:block;font-size:.95rem}
 /* listas con barras */
+.robot{margin-top:1rem;border-color:#E30A17}
+.robot__sub{font-size:.88rem;color:var(--muted);margin:-.2rem 0 .9rem}
+.robot .val{color:#E30A17;text-decoration:none}
 .list{list-style:none;display:flex;flex-direction:column;gap:.55rem}
 .list li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.2rem .8rem;align-items:center;font-size:.9rem}
 .list .lbl{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
@@ -98,6 +101,12 @@ h2{font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercas
       <div class="kpi"><small>Búsquedas</small><strong id="kS">–</strong><span>de carreras o universidades</span></div>
       <div class="kpi"><small>Eligieron universidad</small><strong id="kE">–</strong><span>abrieron “Tu elección”</span></div>
       <div class="kpi"><small>Clics a WhatsApp</small><strong id="kW">–</strong><span>contactos posibles</span></div>
+    </div>
+
+    <div class="card robot" id="robot" hidden>
+      <h2>Becas: avisos del robot</h2>
+      <p class="robot__sub">Cada mañana el robot busca convocatorias nuevas y plazos que cambian. Abre el aviso y escribe <b>aprobar</b> para publicarlo en la web, o <b>rechazar</b>.</p>
+      <ul class="list" id="lR"></ul>
     </div>
 
     <div class="card">
@@ -175,6 +184,15 @@ function chart(perDay) {
   });
 }
 
+// Avisos del robot de becas (issues abiertos en GitHub; el repositorio es público)
+async function avisosBecas() {
+  try {
+    const r = await fetch("https://api.github.com/repos/saliflajayeg/estudiar-en-turquia/issues?state=open&per_page=30");
+    const l = (await r.json()).filter((i) => i.labels.some((x) => ["robot-becas", "becas-nuevas"].includes(x.name)));
+    $("robot").hidden = false;
+    $("lR").innerHTML = l.length ? l.map((i) => `<li><span class="lbl">${esc(i.title)} <small>· ${new Date(i.created_at).toLocaleDateString("es")}${i.comments ? ` · ${i.comments} comentario${i.comments > 1 ? "s" : ""}` : ""}</small></span><a class="val" href="${i.html_url}" target="_blank" rel="noopener">Abrir ↗</a></li>`).join("") : '<li><span class="lbl">No hay avisos pendientes. Todo al día.</span></li>';
+  } catch {}
+}
 async function load() {
   const btn = document.querySelector("#login .btn");
   btn.textContent = "Cargando…"; btn.disabled = true;
@@ -185,6 +203,7 @@ async function load() {
   if (r.status === 401) { showLogin("Contraseña incorrecta."); return; }
   if (!r.ok) { showLogin("No se pudo cargar. Inténtalo de nuevo."); return; }
   const d = await r.json();
+  avisosBecas();
   $("login").hidden = true; $("dash").hidden = false; $("controls").hidden = false;
   const t = d.totals || {};
   $("kV").textContent = g(t.visitors); $("kP").textContent = g(t.views); $("kS").textContent = g(t.searches);

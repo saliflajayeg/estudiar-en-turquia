@@ -25,7 +25,8 @@
       "oficial": "https://turkiyeburslari.gov.tr/",
       "nuestra": "beca.html",
       "destacada": true,
-      "iso": "tr"
+      "iso": "tr",
+      "buscar": "t[üu]rkiye burslar|turkey (government )?scholarship|turkiye scholarship"
     },
     {
       "id": "hungaricum",
@@ -47,7 +48,8 @@
       "abre": "2026-11-01",
       "cierra": "2027-01-15",
       "oficial": "https://stipendiumhungaricum.hu/",
-      "iso": "hu"
+      "iso": "hu",
+      "buscar": "hungaricum"
     },
     {
       "id": "rusia",
@@ -68,7 +70,8 @@
       "abre": "2026-09-15",
       "cierra": "2027-01-15",
       "oficial": "https://education-in-russia.com/",
-      "iso": "ru"
+      "iso": "ru",
+      "buscar": "russian government (quota|scholarship)|russia(n)? (government )?quota"
     },
     {
       "id": "erasmus",
@@ -110,7 +113,8 @@
       "abre": "2027-02-01",
       "cierra": "2027-03-15",
       "oficial": "https://www.studyinkorea.go.kr/",
-      "iso": "kr"
+      "iso": "kr",
+      "buscar": "(global korea|korean government|gks|kgsp).*(graduate|master|ph.?d)"
     },
     {
       "id": "csc",
@@ -132,7 +136,8 @@
       "abre": "2027-01-01",
       "cierra": "2027-04-15",
       "oficial": "https://www.campuschina.org/",
-      "iso": "cn"
+      "iso": "cn",
+      "buscar": "chinese government scholarship|\bcsc scholarship"
     },
     {
       "id": "chevening",
@@ -152,7 +157,8 @@
       "abre": "2027-08-03",
       "cierra": "2027-10-05",
       "oficial": "https://www.chevening.org/scholarship/equatorial-guinea/",
-      "iso": "gb"
+      "iso": "gb",
+      "buscar": "chevening"
     },
     {
       "id": "daad",
@@ -194,7 +200,8 @@
       "abre": "2027-09-15",
       "cierra": "2027-10-15",
       "oficial": "https://www.studyinkorea.go.kr/",
-      "iso": "kr"
+      "iso": "kr",
+      "buscar": "(global korea|korean government|gks|kgsp).*undergraduate"
     },
     {
       "id": "mastercard",
