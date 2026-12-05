@@ -17,8 +17,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261205a">
-<link rel="stylesheet" href="estambul.css?v=20261205a">
+<link rel="stylesheet" href="styles.css?v=20261205b">
+<link rel="stylesheet" href="estambul.css?v=20261205b">
 </head>
 <body class="page-search page-colab page-beca">
 
@@ -28,12 +28,32 @@
       <img src="img/logo.png" alt="" width="40" height="40">
       <span><strong>Estudiar en Turquía</strong><small>por Asesoría de Viajes</small></span>
     </a>
-    <nav class="nav__links" id="menu">
-      <a href="index.html#inicio">Buscar carrera</a>
-      <a href="requisitos.html">Requisitos</a>
-      <a href="index.html#precios">Precios</a>
-      <a href="becas.html">Becas</a>
-      <a href="#inscripcion" class="btn btn--red btn--sm">Inscribirme</a>
+    <nav class="nav__links menu2" id="menu">
+      <a href="publicas.html" class="m2" data-track="Menú: públicas">Universidades públicas</a>
+      <a href="index.html#inicio" class="m2" data-track="Menú: privadas">Universidades privadas</a>
+      <details class="dd">
+        <summary class="m2">Becas</summary>
+        <div class="dd__p">
+          <a href="becas.html" data-track="Menú: becas">Becas gratuitas<small>De gobiernos y fundaciones</small></a>
+          <a href="beca.html" aria-current="page">Beca del Gobierno de Turquía<small>Türkiye Bursları</small></a>
+          <a href="index.html#precios" data-track="Menú: beca todo incluido">Beca todo incluido<small>Paquete de pago: inglés + carrera</small></a>
+        </div>
+      </details>
+      <a href="requisitos.html" class="m2">Requisitos</a>
+      <a href="index.html#vivir" class="m2">Coste de vida</a>
+      <details class="dd">
+        <summary class="m2">Más</summary>
+        <div class="dd__p">
+          <a href="index.html#vivir" class="dd-narrow">Coste de vida</a>
+          <a href="index.html#proceso">Cómo funciona</a>
+          <a href="index.html#precios">Precios</a>
+          <a href="index.html#porque">¿Por qué Turquía?</a>
+          <a href="index.html#padres">Para padres</a>
+          <a href="index.html#faq">Preguntas frecuentes</a>
+          <a href="colabora.html">Colabora con nosotros</a>
+        </div>
+      </details>
+      <a href="index.html#cita" class="btn btn--red btn--sm">Reservar cita</a>
     </nav>
     <button class="nav__burger" id="burger" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
   </div>
@@ -207,6 +227,7 @@
 
 <script src="visit.js"></script>
 <script src="track.js" defer></script>
-<script src="beca.js?v=20261205a" defer></script>
+<script src="menu.js?v=20261205b" defer></script>
+<script src="beca.js?v=20261205b" defer></script>
 </body>
 </html>

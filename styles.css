@@ -1114,3 +1114,30 @@ h3{letter-spacing:-.01em}
 .pubban h3{font-size:1.2rem;margin:.2rem 0}
 .pubban{text-decoration:none;color:inherit}
 .pubban__d{color:var(--muted);font-size:.92rem}
+
+/* Menú agrupado (públicas, privadas, becas, requisitos, coste de vida, más) */
+.nav__links.menu2{gap:1.35rem}
+.nav__links.menu2 a.m2,.menu2 summary.m2{display:block;font-weight:700;font-size:.92rem;opacity:.92;text-decoration:none;cursor:pointer}
+.menu2 .dd{position:relative}
+.menu2 summary{list-style:none;display:flex!important;align-items:center;gap:.3rem;user-select:none}
+.menu2 summary::-webkit-details-marker{display:none}
+.menu2 summary::after{content:"";width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .2s ease}
+.menu2 .dd[open] summary::after{transform:translateY(1px) rotate(-135deg)}
+.menu2 .dd__p{position:absolute;top:calc(100% + 14px);left:-14px;min-width:270px;background:#fff;color:var(--navy);border-radius:16px;padding:6px;box-shadow:0 24px 50px -18px rgba(11,22,48,.45);border:1px solid var(--line);z-index:60}
+.nav__links.menu2 .dd__p a{display:block;padding:.62rem .8rem;border-radius:10px;font-weight:700;font-size:.9rem;text-decoration:none;opacity:1;color:var(--navy)}
+.nav__links.menu2 .dd__p a::after{display:none}
+.menu2 .dd__p a small{display:block;font-weight:500;font-size:.76rem;color:var(--muted);margin-top:1px}
+.menu2 .dd__p a[aria-current="page"]{color:var(--red)}
+@media (hover:hover) and (pointer:fine){.nav__links.menu2 .dd__p a:hover{background:var(--cream)}}
+@media (max-width:1240px) and (min-width:861px){.nav__links.menu2{gap:1rem}.nav__links.menu2 a.m2,.menu2 summary.m2{font-size:.86rem}}
+@media (max-width:1060px) and (min-width:861px){.nav__links.menu2 a.m2[href$="#vivir"]{display:none}.brand small{display:none}}
+@media (max-width:860px){
+  .nav__links.menu2{max-height:100vh;overflow-y:auto}
+  .nav__links.menu2 a.m2{padding:.9rem 0;border-bottom:1px solid var(--line);font-size:1.05rem}
+  .menu2 summary.m2{cursor:default;padding:1.1rem 0 .3rem;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--red);opacity:1}
+  .menu2 summary::after{display:none}
+  .menu2 .dd__p{position:static;min-width:0;box-shadow:none;border:0;padding:0;background:none}
+  .nav__links.menu2 .dd__p a{padding:.75rem 0;border-radius:0;border-bottom:1px solid var(--line);font-size:1rem}
+}
+.nav__links.menu2 .dd__p a.dd-narrow{display:none}
+@media (max-width:1060px) and (min-width:861px){.nav__links.menu2 .dd__p a.dd-narrow{display:block}}
