@@ -1141,3 +1141,4 @@ h3{letter-spacing:-.01em}
 }
 .nav__links.menu2 .dd__p a.dd-narrow{display:none}
 @media (max-width:1060px) and (min-width:861px){.nav__links.menu2 .dd__p a.dd-narrow{display:block}}
+.req-sec:not(.req-sec--white) .bsvc li{background:#fff;border:1px solid var(--line)}
