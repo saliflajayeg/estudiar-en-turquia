@@ -26,22 +26,7 @@
       "nuestra": "beca.html",
       "destacada": true,
       "iso": "tr",
-      "buscar": "t[üu]rkiye burslar|turkey (government )?scholarship|turkiye scholarship",
-      "req": [
-        "Edad: Grado, menos de 21 años; Máster, menos de 30; Doctorado, menos de 35.",
-        "Nota mínima: 70 % en Grado (90 % en Medicina, Odontología y Farmacia); 75 % en Máster y Doctorado.",
-        "No estar ya matriculado en ese mismo nivel en una universidad turca.",
-        "Abierta a todas las nacionalidades, también Guinea Ecuatorial.",
-        "Entrevista si pasas la primera selección."
-      ],
-      "docs": [
-        "Pasaporte o DNI",
-        "Foto reciente",
-        "Título y notas del Bachillerato o de la licenciatura",
-        "Carta de motivación",
-        "Plan de investigación (Doctorado)",
-        "Certificado de idioma, si lo tienes"
-      ]
+      "buscar": "t[üu]rkiye burslar|turkey (government )?scholarship|turkiye scholarship"
     },
     {
       "id": "hungaricum",
@@ -64,22 +49,7 @@
       "cierra": "2027-01-15",
       "oficial": "https://stipendiumhungaricum.hu/",
       "iso": "hu",
-      "buscar": "hungaricum",
-      "req": [
-        "Ser presentado por el organismo de tu país (Guinea Ecuatorial es país socio).",
-        "Cumplir los requisitos de admisión de la carrera y universidad que elijas.",
-        "Idioma: inglés o húngaro, según el programa (cada universidad dice qué certificado acepta).",
-        "Grado: Bachillerato terminado. Máster: licenciatura. Doctorado: máster.",
-        "Puedes elegir hasta 2 programas."
-      ],
-      "docs": [
-        "Pasaporte",
-        "Título y notas, con traducción",
-        "Certificado de idioma o de estudios en inglés",
-        "Carta de motivación en el idioma del programa",
-        "2 cartas de recomendación (Doctorado)",
-        "Certificado médico (solo si te seleccionan)"
-      ]
+      "buscar": "hungaricum"
     },
     {
       "id": "rusia",
@@ -101,21 +71,7 @@
       "cierra": "2027-01-15",
       "oficial": "https://education-in-russia.com/",
       "iso": "ru",
-      "buscar": "russian government (quota|scholarship)|russia(n)? (government )?quota",
-      "req": [
-        "Ser extranjero; abierta a todos los países.",
-        "Estudiar ese nivel por primera vez (no tener ya un título del mismo nivel).",
-        "Grado: Bachillerato terminado. Máster: licenciatura. Doctorado: máster.",
-        "Pruebas de selección o entrevista en línea según la universidad.",
-        "El primer año suele ser curso de ruso, incluido en la beca."
-      ],
-      "docs": [
-        "Pasaporte",
-        "Título y notas, con traducción al ruso legalizada",
-        "Formulario en education-in-russia.com",
-        "Foto",
-        "Certificado médico (al llegar)"
-      ]
+      "buscar": "russian government (quota|scholarship)|russia(n)? (government )?quota"
     },
     {
       "id": "erasmus",
@@ -135,22 +91,7 @@
       "abre": "2026-10-01",
       "cierra": "2027-01-31",
       "oficial": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-      "iso": "eu",
-      "req": [
-        "Tener una licenciatura (o terminarla antes de empezar el máster).",
-        "Cumplir los requisitos de cada máster: carrera previa afín, nivel de inglés, etc.",
-        "No haber tenido antes una beca Erasmus Mundus de máster.",
-        "Se solicita directamente a cada máster, no a la Unión Europea.",
-        "Abierta a estudiantes de todo el mundo."
-      ],
-      "docs": [
-        "Pasaporte",
-        "Título y notas de la licenciatura, con traducción",
-        "Certificado de inglés (IELTS, TOEFL u otro que acepte el máster)",
-        "CV",
-        "Carta de motivación",
-        "Cartas de recomendación"
-      ]
+      "iso": "eu"
     },
     {
       "id": "gks-g",
@@ -173,22 +114,7 @@
       "cierra": "2027-03-15",
       "oficial": "https://www.studyinkorea.go.kr/",
       "iso": "kr",
-      "buscar": "(global korea|korean government|gks|kgsp).*(graduate|master|ph.?d)",
-      "req": [
-        "Menos de 40 años.",
-        "Tener la licenciatura (para Máster) o el máster (para Doctorado) antes de empezar.",
-        "Nota media mínima del 80 % (o estar en el 20 % mejor de la promoción).",
-        "No tener nacionalidad coreana (ni tú ni tus padres).",
-        "Buena salud para estudiar fuera."
-      ],
-      "docs": [
-        "Formulario oficial",
-        "Pasaporte",
-        "Título y notas, legalizados",
-        "Plan de estudios y carta de motivación",
-        "2 cartas de recomendación",
-        "Certificado de idioma (inglés o coreano), si lo tienes"
-      ]
+      "buscar": "(global korea|korean government|gks|kgsp).*(graduate|master|ph.?d)"
     },
     {
       "id": "csc",
@@ -211,23 +137,7 @@
       "cierra": "2027-04-15",
       "oficial": "https://www.campuschina.org/",
       "iso": "cn",
-      "buscar": "chinese government scholarship|\bcsc scholarship",
-      "req": [
-        "Edad: Grado, menos de 25 años; Máster, menos de 35; Doctorado, menos de 40.",
-        "Grado: Bachillerato terminado. Máster: licenciatura. Doctorado: máster.",
-        "No tener nacionalidad china y gozar de buena salud.",
-        "Idioma: chino (HSK) o inglés, según el programa.",
-        "Se solicita por la embajada de China o directamente a algunas universidades."
-      ],
-      "docs": [
-        "Formulario en campuschina.org",
-        "Pasaporte",
-        "Título y notas, legalizados",
-        "Plan de estudios o de investigación",
-        "2 cartas de recomendación (Máster y Doctorado)",
-        "Certificado médico y de antecedentes penales",
-        "Carta de preadmisión de la universidad, si la tienes"
-      ]
+      "buscar": "chinese government scholarship|\bcsc scholarship"
     },
     {
       "id": "chevening",
@@ -248,21 +158,7 @@
       "cierra": "2027-10-05",
       "oficial": "https://www.chevening.org/scholarship/equatorial-guinea/",
       "iso": "gb",
-      "buscar": "chevening",
-      "req": [
-        "Tener una licenciatura que dé acceso a un máster en el Reino Unido.",
-        "Al menos 2.800 horas de experiencia laboral (unos 2 años), sumando prácticas y voluntariado.",
-        "Solicitar 3 másteres distintos y tener una oferta incondicional de uno antes del verano.",
-        "Volver a Guinea Ecuatorial al menos 2 años al terminar.",
-        "Buen nivel de inglés: la solicitud, los ensayos y la entrevista son en inglés."
-      ],
-      "docs": [
-        "Pasaporte",
-        "Título y notas de la licenciatura",
-        "2 cartas de referencia",
-        "4 ensayos (liderazgo, contactos, estudios y planes)",
-        "Certificado de inglés, si lo pide la universidad"
-      ]
+      "buscar": "chevening"
     },
     {
       "id": "daad",
@@ -283,23 +179,7 @@
       "abre": "2027-07-01",
       "cierra": "2027-10-31",
       "oficial": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
-      "iso": "de",
-      "req": [
-        "Licenciatura (normalmente de 4 años) en un campo relacionado con el máster.",
-        "Al menos 2 años de experiencia laboral después de la licenciatura.",
-        "Trabajar en un ámbito ligado al desarrollo de tu país.",
-        "Idioma: inglés o alemán, según el programa.",
-        "Se solicita directamente al máster elegido en la lista de cursos EPOS."
-      ],
-      "docs": [
-        "Formulario DAAD firmado",
-        "CV en formato Europass",
-        "Carta de motivación",
-        "Carta de recomendación",
-        "Certificado de trabajo",
-        "Título y notas, con traducción",
-        "Certificado de idioma"
-      ]
+      "iso": "de"
     },
     {
       "id": "gks-u",
@@ -321,22 +201,7 @@
       "cierra": "2027-10-15",
       "oficial": "https://www.studyinkorea.go.kr/",
       "iso": "kr",
-      "buscar": "(global korea|korean government|gks|kgsp).*undergraduate",
-      "req": [
-        "Menos de 25 años.",
-        "Bachillerato terminado antes del inicio (no se puede tener ya una licenciatura).",
-        "Nota media mínima del 80 % (o estar en el 20 % mejor del curso).",
-        "No tener nacionalidad coreana (ni tú ni tus padres).",
-        "El primer año es curso de coreano, incluido en la beca."
-      ],
-      "docs": [
-        "Formulario oficial",
-        "Pasaporte",
-        "Título y notas del Bachillerato, legalizados",
-        "Carta de motivación y plan de estudios",
-        "1 carta de recomendación",
-        "Certificado de idioma, si lo tienes"
-      ]
+      "buscar": "(global korea|korean government|gks|kgsp).*undergraduate"
     },
     {
       "id": "mastercard",
@@ -357,22 +222,7 @@
       "abre": null,
       "cierra": null,
       "oficial": "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/",
-      "iso": null,
-      "req": [
-        "Ser ciudadano de un país africano.",
-        "Buenas notas y necesidad económica (no poder pagar los estudios).",
-        "Capacidad de liderazgo y compromiso con tu comunidad.",
-        "Cumplir los requisitos de admisión de la universidad socia.",
-        "Cada universidad pone su edad máxima y sus plazos."
-      ],
-      "docs": [
-        "Solicitud de admisión en la universidad",
-        "Título y notas",
-        "Prueba de necesidad económica",
-        "Ensayos personales",
-        "Cartas de recomendación",
-        "Certificado de idioma, según la universidad"
-      ]
+      "iso": null
     }
   ]
 }

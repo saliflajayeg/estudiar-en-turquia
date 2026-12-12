@@ -38,11 +38,6 @@ function pintar() {
       <p class="bcard__k">Cubre</p>
       <p class="bcard__cubre">${b.cubre.map(esc).join(" · ")}</p>
       <p class="bcard__req">${esc(b.requisitos)}</p>
-      ${b.req ? `<details class="breq"><summary>Requisitos y documentos</summary>
-        <p class="breq__k">Requisitos</p><ul>${b.req.map((r) => `<li>${esc(r)}</li>`).join("")}</ul>
-        <p class="breq__k">Documentos habituales</p><ul class="breq__docs">${b.docs.map((r) => `<li>${esc(r)}</li>`).join("")}</ul>
-        <p class="breq__n">Resumen orientativo: cada convocatoria puede cambiar detalles. Te confirmamos los requisitos vigentes antes de solicitar.</p>
-      </details>` : ""}
       <div class="bcard__act">
         <a class="btn btn--red btn--sm" data-ch="Beca: ${esc(b.nombre)}" data-track="Becas: ${esc(b.nombre)}" href="https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener">Solicitar ayuda</a>
         ${b.nuestra ? `<a class="btn btn--navy btn--sm" href="${b.nuestra}">Ver requisitos</a>` : ""}
